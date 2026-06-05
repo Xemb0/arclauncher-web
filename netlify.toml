@@ -1,0 +1,17 @@
+# Netlify config for the standalone Arc Launcher marketing site.
+# Static site — no build step, just publish the repo root.
+
+[build]
+  publish = "."
+
+# Revalidate images each load (etag → cheap 304) so logo/asset swaps show on a
+# normal refresh. Bump to a long max-age once the visuals are settled.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "no-cache"

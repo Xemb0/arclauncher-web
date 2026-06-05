@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arc Launcher — Your home screen, reimagined</title>
+    <meta name="description" content="Arc Launcher is a fast, customizable Android home-screen launcher with a signature circular arc dock, gesture control, a powerful app drawer, and deep theming." />
+    <link rel="icon" href="favicon.ico?v=1" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=1" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=1" />
+    <meta property="og:title" content="Arc Launcher — Your home screen, reimagined" />
+    <meta property="og:description" content="A fast, deeply customizable Android launcher with a circular arc dock and gesture control." />
+    <meta property="og:image" content="https://arclauncher.imautotech.in/images/arc-logo.jpg" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+      .float-animation { animation: float 6s ease-in-out infinite; }
+      .gradient-text {
+        background: linear-gradient(45deg, #22d3ee, #38bdf8, #818cf8);
+        -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      }
+      .glow-effect { box-shadow: 0 0 28px rgba(34, 211, 238, 0.35); }
+    </style>
+  </head>
+  <body class="bg-gray-950 text-white overflow-x-hidden">
+    <!-- Hero -->
+    <section class="min-h-screen flex flex-col lg:flex-row items-center justify-between px-6 py-16 lg:px-20 bg-gradient-to-br from-cyan-950 via-slate-950 to-black relative">
+      <div class="absolute inset-0 overflow-hidden">
+        <div class="absolute top-20 left-10 w-32 h-32 bg-cyan-500/20 rounded-full blur-2xl float-animation"></div>
+        <div class="absolute bottom-20 right-10 w-40 h-40 bg-sky-500/20 rounded-full blur-2xl float-animation" style="animation-delay:-2s;"></div>
+        <div class="absolute top-1/2 left-1/3 w-24 h-24 bg-indigo-500/20 rounded-full blur-2xl float-animation" style="animation-delay:-4s;"></div>
+      </div>
+
+      <div class="lg:w-1/2 text-center lg:text-left relative z-10">
+        <div class="mb-8 flex justify-center lg:justify-start">
+          <img src="images/arc-logo.jpg?v=1" alt="Arc Launcher logo" class="w-24 h-24 rounded-3xl glow-effect object-cover" />
+        </div>
+
+        <h1 class="text-5xl lg:text-7xl font-bold mb-6 leading-tight">
+          <span class="text-white">Your home screen,</span><br />
+          <span class="gradient-text">reimagined.</span>
+        </h1>
+
+        <p class="text-xl lg:text-2xl text-gray-300 mb-8 leading-relaxed">
+          Arc Launcher replaces your Android home screen with a signature circular <strong>arc dock</strong>, fluid gesture control, a powerful app drawer, and customization that goes deep.
+        </p>
+
+        <div class="bg-white/[0.04] backdrop-blur-xl rounded-2xl p-6 mb-8 border border-white/10 shadow-2xl">
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="text-xs font-bold tracking-[0.2em] text-gray-400 uppercase">Available on</h3>
+            <span class="text-[11px] font-semibold text-green-400/90 flex items-center gap-1.5"><span class="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span> Live</span>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=com.autotech.arclauncher" class="flex items-center justify-center gap-3 rounded-xl py-4 bg-white/[0.03] border border-white/10 hover:border-[#3DDC84]/50 hover:bg-white/[0.06] transition-colors">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="#3DDC84"><path d="M17.523 15.341a1.001 1.001 0 1 1 0-2.002 1.001 1.001 0 0 1 0 2.002m-11.046 0a1.001 1.001 0 1 1 0-2.002 1.001 1.001 0 0 1 0 2.002m11.405-6.02 1.997-3.46a.416.416 0 0 0-.152-.567.416.416 0 0 0-.568.152l-2.022 3.503a12.331 12.331 0 0 0-5.137-1.103c-1.84 0-3.583.398-5.138 1.103L4.842 4.946a.416.416 0 0 0-.568-.152.416.416 0 0 0-.152.567l1.997 3.46C2.687 11.07.605 14.32.605 18.073h22.79c0-3.752-2.082-7.003-5.513-8.752"/></svg>
+            <div class="text-left leading-tight"><div class="text-sm font-semibold text-white">Get it on Google Play</div><div class="text-[11px] text-green-400/80 font-medium">Free · Android</div></div>
+          </a>
+          <div class="flex flex-wrap gap-2 mt-5">
+            <span class="inline-flex items-center gap-1.5 text-xs text-gray-300 bg-white/[0.05] border border-white/10 rounded-full px-3 py-1.5">⭕ Arc dock</span>
+            <span class="inline-flex items-center gap-1.5 text-xs text-gray-300 bg-white/[0.05] border border-white/10 rounded-full px-3 py-1.5">👆 Gestures</span>
+            <span class="inline-flex items-center gap-1.5 text-xs text-gray-300 bg-white/[0.05] border border-white/10 rounded-full px-3 py-1.5">🎨 Themes</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+          <a href="https://play.google.com/store/apps/details?id=com.autotech.arclauncher" class="bg-gradient-to-r from-cyan-500 to-sky-600 hover:from-cyan-600 hover:to-sky-700 px-8 py-4 rounded-full font-bold text-white transform hover:scale-105 transition-all duration-300 glow-effect">📱 Get it on Google Play</a>
+          <a href="#features" class="bg-gray-800 hover:bg-gray-700 px-8 py-4 rounded-full font-bold text-white border border-gray-600 transform hover:scale-105 transition-all duration-300">See features</a>
+        </div>
+
+        <p class="text-gray-500 text-xs mt-6">
+          By installing Arc Launcher you agree to our
+          <a href="terms-of-service.html" class="text-cyan-400 hover:text-cyan-300 underline underline-offset-2">Terms of Service</a> and
+          <a href="privacy-policy.html" class="text-cyan-400 hover:text-cyan-300 underline underline-offset-2">Privacy Policy</a>.
+        </p>
+      </div>
+
+      <!-- Hero glyph: the arc logo glowing -->
+      <div class="lg:w-1/2 mt-16 lg:mt-0 flex justify-center relative z-10">
+        <div class="relative">
+          <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/30 to-sky-500/20 blur-3xl rounded-full"></div>
+          <img src="images/arc-logo.jpg?v=1" alt="Arc Launcher" class="relative w-72 h-72 rounded-[2rem] object-cover shadow-2xl border border-cyan-500/20" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="max-w-7xl mx-auto px-6 py-20">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl lg:text-5xl font-bold mb-6"><span class="gradient-text">Built different.</span></h2>
+        <p class="text-xl text-gray-400 max-w-3xl mx-auto">A launcher that's fast, fluid, and yours to shape.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+        <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-cyan-500/50 transition-all">
+          <div class="text-4xl mb-4">⭕</div>
+          <h3 class="text-2xl font-bold mb-3 text-white">The arc dock</h3>
+          <p class="text-gray-400 leading-relaxed">A signature circular seekbar dock puts your favourite apps a thumb-flick away, with a spotlight projection effect that feels alive.</p>
+        </div>
+        <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-sky-500/50 transition-all">
+          <div class="text-4xl mb-4">👆</div>
+          <h3 class="text-2xl font-bold mb-3 text-white">Gesture control</h3>
+          <p class="text-gray-400 leading-relaxed">Map swipes and double-taps to open apps, the notification shade, the dialer, the app drawer and more — your shortcuts, your way.</p>
+        </div>
+        <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-indigo-500/50 transition-all">
+          <div class="text-4xl mb-4">🗂️</div>
+          <h3 class="text-2xl font-bold mb-3 text-white">Powerful app drawer</h3>
+          <p class="text-gray-400 leading-relaxed">A paged grid drawer with instant search and a recent-apps section, so everything you need is one swipe and a few letters away.</p>
+        </div>
+        <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-cyan-500/50 transition-all">
+          <div class="text-4xl mb-4">🎛️</div>
+          <h3 class="text-2xl font-bold mb-3 text-white">Deep customization</h3>
+          <p class="text-gray-400 leading-relaxed">Tune icon size, text colours, drawer backgrounds, dark mode and gestures until the home screen feels exactly right.</p>
+        </div>
+        <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-sky-500/50 transition-all">
+          <div class="text-4xl mb-4">🎨</div>
+          <h3 class="text-2xl font-bold mb-3 text-white">Themes &amp; wallpapers</h3>
+          <p class="text-gray-400 leading-relaxed">Switch up the whole look from the theme marketplace, and set wallpapers that match your vibe.</p>
+        </div>
+        <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-indigo-500/50 transition-all">
+          <div class="text-4xl mb-4">⚡</div>
+          <h3 class="text-2xl font-bold mb-3 text-white">Fast &amp; edge-to-edge</h3>
+          <p class="text-gray-400 leading-relaxed">Smooth, lightweight and fullscreen, with a built-in Google search bar (Lens &amp; Assistant) and a clean clock widget.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pro -->
+    <section class="max-w-5xl mx-auto px-6 py-12">
+      <div class="bg-gradient-to-r from-cyan-900/40 to-sky-900/40 rounded-3xl p-10 text-center border border-cyan-500/20">
+        <h2 class="text-3xl font-bold mb-3">Go <span class="gradient-text">Pro</span></h2>
+        <p class="text-gray-300 max-w-2xl mx-auto">Arc Launcher is free to use. Upgrade to Pro to remove ads and unlock premium themes and customization — a one-tap upgrade inside the app.</p>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section id="download" class="max-w-3xl mx-auto px-6 py-12 text-center">
+      <h2 class="text-3xl font-bold mb-4"><span class="gradient-text">Download</span> Arc Launcher</h2>
+      <p class="text-gray-400 mb-6">Free on Google Play. Set it as your default home screen and make it yours.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.autotech.arclauncher" class="inline-block bg-gradient-to-r from-cyan-500 to-sky-600 hover:from-cyan-600 hover:to-sky-700 px-8 py-4 rounded-full font-bold">Get it on Google Play</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black/60 backdrop-blur-sm border-t border-gray-800 py-12">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <div class="flex justify-center items-center space-x-3 mb-6">
+          <img src="images/arc-logo.jpg?v=1" alt="Arc Launcher logo" class="w-12 h-12 rounded-xl object-cover" />
+          <span class="text-2xl font-bold gradient-text">Arc Launcher</span>
+        </div>
+        <p class="text-gray-400 mb-6">© 2026 Arc Launcher by Imautotech — your home screen, reimagined.</p>
+        <div class="flex flex-wrap justify-center gap-6 text-sm">
+          <a href="privacy-policy.html" class="text-cyan-400 hover:text-cyan-300">Privacy Policy</a>
+          <a href="terms-of-service.html" class="text-cyan-400 hover:text-cyan-300">Terms of Service</a>
+          <a href="contact.html" class="text-cyan-400 hover:text-cyan-300">Contact Us</a>
+          <a href="https://imautotech.in/support/?product=arc-launcher" class="text-cyan-400 hover:text-cyan-300">Help Center</a>
+          <a href="https://imautotech.in/support/delete.html?product=arc-launcher" class="text-cyan-400 hover:text-cyan-300">Delete Account</a>
+          <a href="https://imautotech.in/" class="text-sky-400 hover:text-sky-300">Need an App Built?</a>
+        </div>
+        <p class="text-gray-500 text-sm mt-8 pt-6 border-t border-gray-800">Made with ❤️ for Android</p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+          a.addEventListener('click', function (e) { var t=document.querySelector(this.getAttribute('href')); if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); } });
+        });
+      });
+    </script>
+  </body>
+</html>
